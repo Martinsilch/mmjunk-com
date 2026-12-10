@@ -125,7 +125,7 @@ const MM_SERVICES = [
     slug: 'commercial-appliance-removal',
     name: 'Commercial Appliance & Reach-In Removal',
     category: 'Specialty Pickup',
-    shortDescription: 'Heavy hydraulic liftgate extraction and EPA refrigerant recovery for commercial coolers.',
+    shortDescription: 'Heavy heavy-duty loading ramp extraction and EPA refrigerant recovery for commercial coolers.',
   },
   {
     slug: 'estate-cleanout',
@@ -173,7 +173,7 @@ const CANONICAL_JOBS = [
     serviceType: 'Commercial Appliance Removal',
     itemCategory: '3 Commercial Reach-in Coolers (~1,500 lbs)',
     weightLbs: 1500,
-    equipmentUsed: 'Hydraulic Liftgate, 16-ft High-Wall Box Truck, Heavy Appliance Dolly',
+    equipmentUsed: 'heavy-duty loading ramp, 12x8x5 ft Isuzu NPR dump truck, Heavy Appliance Dolly',
     disposalSite: 'Bow Lake Recycling & Transfer Station (EPA Freon Reclamation)',
     disposalReceipt: 'FW-COOLER-0926',
     customerReview:

@@ -9,7 +9,7 @@ const VERIFIED_JOBS = [
     serviceType: 'Commercial Appliance Removal',
     itemCategory: '3 Commercial Reach-in Coolers (~1,500 lbs)',
     weightLbs: 1500,
-    equipmentUsed: 'Hydraulic Liftgate, 16-ft High-Wall Box Truck, Heavy Appliance Dolly',
+    equipmentUsed: 'heavy-duty loading ramp, 12x8x5 ft Isuzu NPR dump truck, Heavy Appliance Dolly',
     disposalSite: 'Bow Lake Recycling & Transfer Station (EPA Freon Reclamation)',
     disposalReceipt: 'FW-COOLER-0926',
     customerReview: 'M&M Junk Removal did an exceptional job clearing out our restaurant equipment in Federal Way! As a local restaurant owner, I needed three heavy commercial refrigerators hauled away and properly disposed of. I called Martin, and he gave me a fair flat-rate quote with zero runaround. He showed up on time, carefully navigated tight kitchen doors without scratching anything, and loaded everything quickly. Professional, honest, and reliable. Highly recommend M&M Junk Removal for any commercial or business cleanouts!',

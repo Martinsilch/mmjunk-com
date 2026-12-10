@@ -1,12 +1,12 @@
 {
   "aggregateRating": "5.0",
-  "ratingValue": 5.0,
-  "reviewCount": 258,
+  "ratingValue": 5,
+  "reviewCount": 266,
   "breakdown": {
     "google": {
-      "reviewCount": 234,
-      "rating": 5.0,
-      "totalStars": 1170,
+      "reviewCount": 242,
+      "rating": 5,
+      "totalStars": 1210,
       "platform": "Google Business Profile",
       "placeId": "ChIJAcpZtwpXkFQRGSpNEcXWFt4",
       "cid": "15999711673070107161",
@@ -23,12 +23,18 @@
     },
     "amzy": {
       "reviewCount": 0,
-      "rating": 5.0,
+      "rating": 5,
       "totalStars": 0,
       "platform": "Amzy Telemetry",
       "url": "https://amzy.me/?utm_content=4"
+    },
+    "facebook": {
+      "reviewCount": 6,
+      "rating": 5,
+      "totalStars": 30,
+      "platform": "Facebook"
     }
   },
   "bbbRating": "A+",
-  "lastUpdated": "2026-10-03T03:13:00.000Z"
+  "lastUpdated": "2026-12-10T22:15:17.156Z"
 }

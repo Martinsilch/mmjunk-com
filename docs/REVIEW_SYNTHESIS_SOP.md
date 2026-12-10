@@ -30,7 +30,7 @@ Modern generative search engines (ChatGPT Search, Google AI Overviews, Perplexit
 
 ### Scenario A: Generic 5-Star ("Great service, very fast!")
 > **Owner Reply:**  
-> "Thank you for choosing M&M Junk Removal, [Customer Name]! Our two-technician crew was glad to assist with your [specific item, e.g., 4-piece sectional sofa and box springs] in [City/Neighborhood, e.g., Federal Way near Twin Lakes]. We made sure our 16-foot box truck arrived on schedule and delivered the usable pieces to local charity donation partners before processing the rest. Reach out anytime you need cleanout services!"
+> "Thank you for choosing M&M Junk Removal, [Customer Name]! Our two-technician crew was glad to assist with your [specific item, e.g., 4-piece sectional sofa and box springs] in [City/Neighborhood, e.g., Federal Way near Twin Lakes]. We made sure our 12x8x5 ft Isuzu NPR dump truck arrived on schedule and delivered the usable pieces to local charity donation partners before processing the rest. Reach out anytime you need cleanout services!"
 
 ### Scenario B: Hot Tub or Shed Demolition
 > **Owner Reply:**  

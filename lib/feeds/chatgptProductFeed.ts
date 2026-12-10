@@ -220,7 +220,7 @@ export const RAW_CATALOG_DATA = [
     itemId: 'MMJ-SVC-COMMERCIAL-APPLIANCE',
     offerId: 'mmjunk-MMJ-SVC-COMMERCIAL-APPLIANCE',
     title: 'Commercial Appliance Removal and EPA Freon Recovery',
-    description: 'Certified extraction and recycling of commercial reach-in and walk-in coolers, restaurant freezers, ice makers, and industrial appliances across South King and Pierce Counties, WA. Base rate: $150. Includes certified EPA Section 608 Freon refrigerant evacuation, hydraulic liftgate loading, and scrap metal salvage.',
+    description: 'Certified extraction and recycling of commercial reach-in and walk-in coolers, restaurant freezers, ice makers, and industrial appliances across South King and Pierce Counties, WA. Base rate: $150. Includes certified EPA Section 608 Freon refrigerant evacuation, heavy-duty loading ramp loading, and scrap metal salvage.',
     url: `${CANONICAL_SITE_URL}/services/commercial-appliance-removal`,
     imageUrl: `${CANONICAL_SITE_URL}/assets/images/Enumclaw%20Trash%20and%20Refrigerator%20Removal.png`,
     additionalImageUrls: [PRIMARY_HERO_IMAGE],

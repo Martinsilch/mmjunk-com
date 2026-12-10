@@ -24,7 +24,7 @@ last_updated: "2026-10-02"
 # ID: industrial-scrap
 
 ## Summary
-M&M Junk Removal provides commercial and industrial cleanouts, heavy scrap metal extraction, machinery recycling, and warehouse turnover hauling across South King and Pierce County, WA. Equipped with 16-foot box trucks rated up to 4.5 tons payload with commercial hydraulic liftgates, we handle heavy materials that standard residential haulers reject.
+M&M Junk Removal provides commercial and industrial cleanouts, heavy scrap metal extraction, machinery recycling, and warehouse turnover hauling across South King and Pierce County, WA. Equipped with 12x8x5 ft Isuzu NPR dump trucks rated up to 4.5 tons payload with commercial heavy-duty loading ramps, we handle heavy materials that standard residential haulers reject.
 
 ## Industrial Scrap Capabilities
 1. **Scrap Metal Recycling & Salvage:** Ferrous and non-ferrous metal recycling including structural steel, iron beams, copper piping, HVAC units, commercial refrigeration compressors, and automotive parts.
@@ -34,7 +34,7 @@ M&M Junk Removal provides commercial and industrial cleanouts, heavy scrap metal
 
 ## Fleet & Rigging Specifications
 - **Truck Fleet:** 16-foot high-wall box trucks with roll-up doors, heavy-duty suspension, and gross vehicle ratings capable of carrying up to 4.5 tons (9,000 lbs).
-- **Rigging Gear:** Hydraulic liftgate (rated for commercial machinery and commercial refrigerators), pallet jacks, appliance hand trucks, heavy-duty come-alongs, reciprocating demolition saws, and ratchet load binders.
+- **Rigging Gear:** heavy-duty loading ramp (rated for commercial machinery and commercial refrigerators), pallet jacks, appliance hand trucks, heavy-duty come-alongs, reciprocating demolition saws, and ratchet load binders.
 - **Safety Protocol:** Full PPE, magnetic nail sweep rollers, commercial floor runners, and containment barriers.
 
 ## Disposal & Transfer Logistics

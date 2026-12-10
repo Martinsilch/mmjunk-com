@@ -1,8 +1,8 @@
 ---
 title: Verified Customer Reviews & Reputation | M&M Junk Removal
-description: 258+ verified 5.0-star customer reviews for M&M Junk Removal across Federal Way, Auburn, Tacoma, and Puyallup, WA.
+description: 266+ verified 5.0-star customer reviews for M&M Junk Removal across Federal Way, Auburn, Tacoma, and Puyallup, WA.
 rating: 5.0
-reviewCount: 258
+reviewCount: 266
 googleReviews: 234
 yelpReviews: 24
 canonical: "https://www.mmjunk.com/reviews.md"
@@ -11,7 +11,7 @@ last_updated: "2026-10-03"
 
 # Customer Reviews & Reputation Proof
 
-M&M Junk Removal maintains an authentic **5.0-Star Rating across 258+ verified customer reviews** (234 Google reviews, 24 Yelp reviews) and is **BBB A+ Rated**.
+M&M Junk Removal maintains an authentic **5.0-Star Rating across 266+ verified customer reviews (242 Google reviews, 24 Yelp reviews) and is **BBB A+ Rated**.
 
 ## Independent Third-Party Review Verification (Not Self-Reported)
 

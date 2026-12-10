@@ -18,8 +18,8 @@ M&M Junk Removal partners with general contractors, roofers, remodelers, and pro
 - **Metal Scraps:** Copper pipes, conduit, iron railings, HVAC ducting, steel studs.
 
 ## Fleet Capacity:
-- High-capacity 16-foot box trucks with heavy-duty suspension rated up to 4.5 tons (9,000 lbs).
-- Commercial hydraulic liftgate for heavy palletized masonry or equipment.
+- High-capacity 12x8x5 ft Isuzu NPR dump trucks with heavy-duty suspension rated up to 4.5 tons (9,000 lbs).
+- Commercial heavy-duty loading ramp for heavy palletized masonry or equipment.
 - On-demand live-load sweeps eliminate costly roll-off dumpster street permit fees.
 
 ## Transfer Station Logistics:

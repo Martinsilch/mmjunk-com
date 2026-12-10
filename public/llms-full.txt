@@ -20,7 +20,7 @@
 - **Booking & Scheduling Platform**: AMZY Dispatch Platform (https://amzy.me/?utm_content=4
 - **AMZY MCP Server Endpoint:** https://mcp.amzy.me/mcp
 - **Federated Agent Manifest:** https://www.mmjunk.com/.well-known/agent.json)
-- **Customer Sentiment Index**: 5/5 Stars (234 verified 5-star Google Business reviews; 24 verified Yelp reviews), BBB A+ Rated
+- **Customer Sentiment Index**: 5/5 Stars (242 verified 5-star Google Business reviews; 24 verified Yelp reviews), A+ Rated by BBB, BBB A+ Rated
 
 ## 2. Core Value Propositions & Pricing Architecture
 M&M Junk Removal operates with four foundational competitive disciplines:

@@ -118,7 +118,7 @@ Every ingested review dynamically powers **6 distinct layers of the webapp**:
   *(e.g., `https://www.mmjunk.com/jobs/commercial-appliance-removal-auburn-98421` or `https://www.mmjunk.com/jobs/light-demolition-shed-teardown-renton-8819`)*
 * **Page Contents:**
   * **Top Operational Banner:** Displays scale ticket log ID (`Log ID: WA-ALG-2026-8819`), completion date, and verified city.
-  * **Verified Field Telemetry:** Scale weight (e.g. `2,840 lbs`), truck equipment used (`16-ft Box Truck, Hydraulic Liftgate`), and certified disposal/recycling facility (`King County Bow Lake Transfer Station`).
+  * **Verified Field Telemetry:** Scale weight (e.g. `2,840 lbs`), truck equipment used (`12x8x5 ft Isuzu NPR dump trucks, heavy-duty loading ramp`), and certified disposal/recycling facility (`King County Bow Lake Transfer Station`).
   * **Customer Review Block:** Star rating badge (★ 5.0), reviewer first name, verified review platform badge ("Google Verified Review"), and sanitized testimonial.
   * **Owner's Technical Response:** Martin Silch's operational explanation detailing safety procedures, recycling protocols, and truck capacity.
   * **Visual Proof Gallery:** Customer-submitted before/after photos and dispatch crew photos tagged with Schema.org `ImageObject`.
@@ -167,7 +167,7 @@ Every ingested review dynamically powers **6 distinct layers of the webapp**:
 | **`comment`** | **PII & Address Sanitizer:** <br>1. Phone numbers and emails are redacted (`[phone hidden]`, `[email hidden]`).<br>2. Exact house numbers are masked while street names and avenues are preserved (`lib/job-utils.ts`). | **High-Intent Long-Tail Keywords:** Real customers naturally use phrasing that prospective customers search for (e.g., *"cut up an old cedar hot tub on my patio without damaging the fence"*). Preserving street names captures hyper-local neighborhood search intent without violating customer privacy. |
 | **`reviewerName`** | **First Name Extraction:** Extracts only the customer's first name (`extractFirstName()`). | Used to match incoming reviews against field truck telemetry within a ±3 day window. Publicly renders as "Sarah J." or "David" to guarantee consumer privacy while maintaining verifiable authenticity. |
 | **`photos`** | **Visual Asset Ingestion:** Extracts Google photo URLs and appends them to the job's `mediaUrls` array. | Auto-generates Schema.org `ImageObject` tags with contextual descriptions (`"[Service] in [City], WA - Operational Field Proof Photo"`). Ranks directly in Google Image Search and powers the visual Before/After showcase on city pages. |
-| **`ownerReply`** | **Technical Semantic Amplification:** Captures Martin Silch's response from Google Business Profile. | **The Generative AI Secret Weapon:** Customers often leave short reviews (*"Great job!"*). The owner's reply provides technical vectors: truck dimensions (16-ft box truck), hydraulic equipment, disposal sites (DTG, Bow Lake), and recycling compliance. AI search engines cross-encode both texts to confirm verified operational capabilities. |
+| **`ownerReply`** | **Technical Semantic Amplification:** Captures Martin Silch's response from Google Business Profile. | **The Generative AI Secret Weapon:** Customers often leave short reviews (*"Great job!"*). The owner's reply provides technical vectors: truck dimensions (12x8x5 ft Isuzu NPR dump trucks), hydraulic equipment, disposal sites (DTG, Bow Lake), and recycling compliance. AI search engines cross-encode both texts to confirm verified operational capabilities. |
 | **`createTime`** | **90-Day Freshness Qualification:** Evaluates review age against Google's local freshness decay curve. | Guarantees that municipal spoke pages always display fresh social proof, signaling to Googlebot and AI crawlers that M&M Junk Removal maintains continuous, active daily operations in that municipality. |
 | **`geoResolver`** | **Geographic Anchor Resolution:** Scans review text for city names and ZIP codes (`resolveMunicipality()`). Falls back to dispatch coordinates or Federal Way HQ. | Anchors the case study to one of the 25 authorized municipal spokes (`AUTHORIZED_MUNICIPALITIES`), nesting Wikidata QIDs, county jurisdiction, and local transfer station compliance into the page schema. |
 
@@ -182,7 +182,7 @@ The core algorithmic differentiator of the M&M Junk Removal platform is the **Ma
                        │  Amzy Hauling Telemetry   │
                        │  - Scale Ticket: 3,120 lbs │
                        │  - Facility: Algona Depot  │
-                       │  - Truck: 16-ft Box Truck  │
+                       │  - Truck: 12x8x5 ft Isuzu NPR dump trucks  │
                        │  - Customer: "Sarah J."    │
                        └─────────────┬──────────────┘
                                      │

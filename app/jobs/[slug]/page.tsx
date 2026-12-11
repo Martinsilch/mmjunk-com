@@ -567,7 +567,7 @@ export default async function JobStoryPage({ params }: JobPageProps) {
                 </tr>
                 <tr style={{ borderBottom: '1px solid #f1f5f9' }}>
                   <td style={{ padding: '12px 20px', fontWeight: 700, color: '#64748b', backgroundColor: '#fafbfc' }}>Fleet & Rigging</td>
-                  <td style={{ padding: '12px 20px' }}>{job.equipmentUsed || '16-foot High-Wall Box Truck, heavy-duty loading ramp'}</td>
+                  <td style={{ padding: '12px 20px' }}>{job.equipmentUsed || '16-foot High-Wall Isuzu NPR dump truck, heavy-duty loading ramp'}</td>
                 </tr>
                 <tr style={{ borderBottom: '1px solid #f1f5f9' }}>
                   <td style={{ padding: '12px 20px', fontWeight: 700, color: '#64748b', backgroundColor: '#fafbfc' }}>Disposal & Eco Facility</td>

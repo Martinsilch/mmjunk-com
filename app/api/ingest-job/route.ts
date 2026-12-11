@@ -11,7 +11,7 @@ const IngestPayloadSchema = z.object({
   serviceType: z.string().optional().default('Junk Removal & Hauling'),
   itemCategory: z.string().optional().default('Bulky Items & General Debris'),
   weightLbs: z.union([z.number(), z.string().regex(/^\d+$/).transform(Number)]).optional(),
-  equipment: z.string().optional().default('16-foot High-Wall Box Truck'),
+  equipment: z.string().optional().default('16-foot High-Wall Isuzu NPR dump truck'),
   disposalSite: z.string().optional().default('Regional Certified Transfer Station'),
   disposalReceipt: z.string().optional(),
   // Review fields (supports GBP/Zapier formats)

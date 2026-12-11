@@ -33,9 +33,9 @@ M&M Junk Removal provides commercial and industrial cleanouts, heavy scrap metal
 4. **Heavy Masonry & Demolition Scrap:** Slabs of broken concrete (up to 400+ lbs per chunk), cinderblocks, asphalt, tile debris, and structural framing studs.
 
 ## Fleet & Rigging Specifications
-- **Truck Fleet:** 16-foot high-wall box trucks with roll-up doors, heavy-duty suspension, and gross vehicle ratings capable of carrying up to 4.5 tons (9,000 lbs).
+- **Truck Fleet:** 16-foot high-wall Isuzu NPR dump truck with roll-up doors, heavy-duty suspension, and gross vehicle ratings capable of carrying up to 4.5 tons (9,000 lbs).
 - **Rigging Gear:** heavy-duty loading ramp (rated for commercial machinery and commercial refrigerators), pallet jacks, appliance hand trucks, heavy-duty come-alongs, reciprocating demolition saws, and ratchet load binders.
-- **Safety Protocol:** Full PPE, magnetic nail sweep rollers, commercial floor runners, and containment barriers.
+- **Safety Protocol:** Full PPE, thorough broom-swept cleanup rollers, commercial floor runners, and containment barriers.
 
 ## Disposal & Transfer Logistics
 - Metal scrap routed directly to certified industrial metal recycling yards (Seattle, Tacoma, Tukwila).

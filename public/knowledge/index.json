@@ -77,6 +77,35 @@
         "amzy-projection",
         "machine-readable"
       ]
+    },
+    {
+      "id": "electronics-recycling",
+      "topic": "Electronics Removal & Certified E-Waste Recycling",
+      "url": "https://www.mmjunk.com/knowledge/electronics-recycling.md",
+      "priority": "critical",
+      "tags": [
+        "electronics",
+        "e-waste",
+        "e-cycle-wa",
+        "it-decommissioning",
+        "commercial",
+        "residential"
+      ]
+    },
+    {
+      "id": "equipment",
+      "topic": "Fleet, Heavy Machinery & Equipment Capabilities",
+      "url": "https://www.mmjunk.com/knowledge/equipment.md",
+      "priority": "high",
+      "tags": [
+        "fleet",
+        "isuzu-npr",
+        "forklift",
+        "boom-lift",
+        "excavator",
+        "semi-truck",
+        "tools"
+      ]
     }
   ]
 }

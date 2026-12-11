@@ -91,6 +91,12 @@
     <priority>0.88</priority>
   </url>
   <url>
+    <loc>https://www.mmjunk.com/services/electronics-removal</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
     <loc>https://www.mmjunk.com/jobs</loc>
     <lastmod>2026-10-03</lastmod>
     <changefreq>daily</changefreq>

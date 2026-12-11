@@ -347,6 +347,32 @@ const RAW_CATALOG_DATA = [
     additionalImageUrls: [PRIMARY_HERO_IMAGE],
     priceAmount: '220.00',
     productCategory: 'Business & Industrial > Construction & Demolition > Debris Removal'
+  },
+  {
+    itemId: 'MMJ-SVC-ELECTRONICS',
+    offerId: 'mmjunk-MMJ-SVC-ELECTRONICS',
+    title: 'Electronics Removal and Certified E-Waste Recycling',
+    description: 'Specialized residential and commercial electronics removal across South King and Pierce Counties, WA: TVs, computer monitors, desktops, laptops, printers, and AV equipment. Minimum dispatch: $95 (100% E-Cycle WA certified recycling diversion included).',
+    url: `${CANONICAL_SITE_URL}/services/electronics-removal`,
+    imageUrl: PRIMARY_HERO_IMAGE,
+    additionalImageUrls: [
+      `${CANONICAL_SITE_URL}/assets/images/Cleanup%20Before%20and%20after.png`
+    ],
+    priceAmount: '95.00',
+    productCategory: 'Business & Industrial > Waste Management & Hauling > E-Waste Recycling'
+  },
+  {
+    itemId: 'MMJ-SVC-COMMERCIAL-IT',
+    offerId: 'mmjunk-MMJ-SVC-COMMERCIAL-IT',
+    title: 'Commercial IT, Server Rack and Office Electronics Decommissioning',
+    description: 'Commercial IT equipment extraction for offices, schools, and server rooms across South King and Pierce Counties, WA: server racks, UPS backups, copiers, and palletized e-waste. Base 1 pickup load: $220. Includes 12x8x5 ft Isuzu NPR ramp extraction, forklift/semi access, Net-14 invoicing, and COI.',
+    url: `${CANONICAL_SITE_URL}/services/electronics-removal#commercial`,
+    imageUrl: PRIMARY_HERO_IMAGE,
+    additionalImageUrls: [
+      `${CANONICAL_SITE_URL}/assets/images/Enumclaw%20Trash%20and%20Refrigerator%20Removal.png`
+    ],
+    priceAmount: '220.00',
+    productCategory: 'Business & Industrial > Waste Management & Hauling > Commercial IT Decommissioning'
   }
 ];
 

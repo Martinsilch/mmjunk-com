@@ -155,7 +155,7 @@ const MM_SERVICES = [
     slug: 'light-demolition-services',
     name: 'Light Demolition Services',
     category: 'Demolition & Tear-Down',
-    shortDescription: 'Shed teardowns, fence tear-out, deck dismantling, sports courts, and magnetic nail sweeps.',
+    shortDescription: 'Shed teardowns, fence tear-out, deck dismantling, sports courts, and thorough broom-swept cleanup.',
   },
   {
     slug: 'yard-waste-removal',
@@ -191,7 +191,7 @@ const CANONICAL_JOBS = [
     serviceType: 'Estate Liquidation & Moving Cleanouts',
     itemCategory: 'Staged Driveway Moving Cleanout (~1,850 lbs)',
     weightLbs: 1850,
-    equipmentUsed: '16-foot High-Wall Box Truck, Multi-Man Crew, Appliance Dolly',
+    equipmentUsed: '16-foot High-Wall Isuzu NPR dump truck, Multi-Man Crew, Appliance Dolly',
     disposalSite: 'Tacoma Recovery & Transfer Center',
     disposalReceipt: 'TAC-MOVE-0917',
     customerReview:
@@ -209,7 +209,7 @@ const CANONICAL_JOBS = [
     serviceType: 'Residential Heavy Item Disassembly',
     itemCategory: '320-lb Commercial Gym Treadmill',
     weightLbs: 320,
-    equipmentUsed: 'Pneumatic Tool Disassembly Rig, Heavy Moving Straps, 16ft Box Truck',
+    equipmentUsed: 'Pneumatic Tool Disassembly Rig, Heavy Moving Straps, 12x8x5 ft Isuzu NPR dump truck',
     disposalSite: 'Algona Transfer Station & Metal Recycling',
     disposalReceipt: 'FW-FIT-0929',
     customerReview:
@@ -227,7 +227,7 @@ const CANONICAL_JOBS = [
     serviceType: 'Yard Waste & Storm Timber Clearing',
     itemCategory: '2,100 lbs Birch Tree Timber Logs & Brush',
     weightLbs: 2100,
-    equipmentUsed: 'Chainsaw Rigging, Heavy Tarp Drag System, 16ft High-Wall Box Truck',
+    equipmentUsed: 'Chainsaw Rigging, Heavy Tarp Drag System, 12x8x5 ft High-Wall Isuzu NPR dump truck',
     disposalSite: 'Cedar Grove Composting Facility (Maple Valley)',
     disposalReceipt: 'AUB-YARD-0920',
     customerReview:
@@ -249,7 +249,7 @@ const CANONICAL_JOBS = [
     disposalSite: 'Bow Lake Transfer Station (Wood Recycling)',
     disposalReceipt: 'AUB-DEMO-0922',
     customerReview:
-      'Tore down an old rotting playset in our backyard in just a couple hours. The magnetic nail sweep gave us peace of mind for the kids and dogs. Amazing service and great price.',
+      'Tore down an old rotting playset in our backyard in just a couple hours. The thorough broom-swept cleanup gave us peace of mind for the kids and dogs. Amazing service and great price.',
     reviewRating: 5,
     reviewerName: 'Erin Davis',
     reviewPlatform: 'Google',
@@ -263,7 +263,7 @@ const CANONICAL_JOBS = [
     serviceType: 'Concrete & Masonry Demolition Removal',
     itemCategory: '3,850 lbs Broken Concrete Foundation Slabs',
     weightLbs: 3850,
-    equipmentUsed: 'Heavy Sledge Rigging, Wheelbarrows, Heavy-Duty Box Truck (4.5t rating)',
+    equipmentUsed: 'Heavy Sledge Rigging, Wheelbarrows, Heavy-Duty Isuzu NPR dump truck (4.5t rating)',
     disposalSite: 'Tacoma Concrete Recycling & Aggregate Crushing Center',
     disposalReceipt: 'TAC-CONC-0924',
     customerReview:
@@ -282,7 +282,7 @@ const CANONICAL_JOBS = [
     itemCategory: '2,850 lbs Basketball Court Half-Wall & Framing',
     weightLbs: 2850,
     diversionRatePct: 100,
-    equipmentUsed: 'Precision Cutting Gear, Chain-Link Tension Rigging, Magnetic Nail Sweep',
+    equipmentUsed: 'Precision Cutting Gear, Chain-Link Tension Rigging, thorough broom-swept cleanup',
     disposalSite: 'DTG Recycle Center (Renton, WA) • 100% Landfill Diversion',
     disposalReceipt: 'DTG-RNT-100D',
     diversionFacility: 'DTG Recycle Center (Renton, WA)',

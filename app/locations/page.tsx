@@ -427,7 +427,7 @@ export default async function LocationsHubPage() {
                       {job.itemCategory} {job.weightLbs ? `(~${job.weightLbs.toLocaleString()} lbs)` : ''}
                     </td>
                     <td style={{ padding: '12px 16px', borderRight: '1px solid #e5e7eb' }}>
-                      {job.equipmentUsed || '16ft Box Truck with Liftgate'}
+                      {job.equipmentUsed || '12x8x5 ft Isuzu NPR dump truck with Liftgate'}
                     </td>
                     <td style={{ padding: '12px 16px' }}>
                       {job.disposalSite || 'Certified Regional Facility'}

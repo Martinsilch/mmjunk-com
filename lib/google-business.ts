@@ -68,7 +68,7 @@ export async function fetchGoogleReview(reviewName: string): Promise<DecodedRevi
         : 'Prompt junk removal in Federal Way. Fair rate, transparent pricing, and super fast.',
       createTime: new Date().toISOString(),
       ownerReply: isKent
-        ? 'Thank you David! It was great working with you in Kent. Glad we could load everything onto our 16ft box truck and recycle the appliances properly.'
+        ? 'Thank you David! It was great working with you in Kent. Glad we could load everything onto our 12x8x5 ft Isuzu NPR dump truck and recycle the appliances properly.'
         : 'Thank you Rachel! We appreciate your business and review in Federal Way.',
       ownerReplyDate: new Date().toISOString(),
       reviewerPhotoUrl: 'https://lh3.googleusercontent.com/a/default-user',

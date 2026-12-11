@@ -38,7 +38,7 @@ Modern generative search engines (ChatGPT Search, Google AI Overviews, Perplexit
 
 ### Scenario C: Commercial Remodel Debris / Contractor
 > **Owner Reply:**  
-> "We appreciate your partnership on this project, [Customer Name]! Handling heavy construction debris like drywall, tile, and framing lumber requires high-payload capability. Our commercial box truck (rated up to 4.5 tons) was glad to keep your [City, e.g., Kent Valley] jobsite clean and haul directly to the regional transfer facility. Looking forward to your next renovation phase!"
+> "We appreciate your partnership on this project, [Customer Name]! Handling heavy construction debris like drywall, tile, and framing lumber requires high-payload capability. Our commercial Isuzu NPR dump truck (rated up to 4.5 tons) was glad to keep your [City, e.g., Kent Valley] jobsite clean and haul directly to the regional transfer facility. Looking forward to your next renovation phase!"
 
 ---
 

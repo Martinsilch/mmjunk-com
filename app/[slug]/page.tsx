@@ -576,7 +576,7 @@ export default async function DynamicSpokePage({ params }: PageProps) {
               🔨 Specialized Light Demolition
             </h3>
             <p style={{ fontSize: '14px', color: '#4b5563', margin: 0 }}>
-              Safe dismantling and removal of rotting backyard sheds, old hot tubs, cracked decks, and damaged fencing with magnetic nail sweeps.
+              Safe dismantling and removal of rotting backyard sheds, old hot tubs, cracked decks, and damaged fencing with thorough broom-swept cleanup.
             </p>
           </div>
           <div style={{ border: '1px solid #e5e7eb', borderRadius: '10px', padding: '20px', backgroundColor: '#ffffff' }}>
@@ -730,7 +730,7 @@ export default async function DynamicSpokePage({ params }: PageProps) {
                       {job.itemCategory} {job.weightLbs ? `(~${job.weightLbs.toLocaleString()} lbs)` : '(Standard Volume)'}
                     </td>
                     <td style={{ padding: '12px 16px', borderRight: '1px solid #e5e7eb' }}>
-                      {job.equipmentUsed || '16ft Box Truck with Liftgate'}
+                      {job.equipmentUsed || '12x8x5 ft Isuzu NPR dump truck with Liftgate'}
                     </td>
                     <td style={{ padding: '12px 16px' }}>
                       {job.disposalSite || 'Regional Certified Transfer Facility'}
@@ -814,7 +814,7 @@ export default async function DynamicSpokePage({ params }: PageProps) {
                       </div>
                     </div>
                     <div style={{ padding: '12px 14px', fontSize: '13px', fontWeight: 600, color: '#334155' }}>
-                      Clean Surface &amp; Magnetic Nail Sweep Complete
+                      Clean Surface &amp; thorough broom-swept cleanup Complete
                     </div>
                   </div>
                 </div>
